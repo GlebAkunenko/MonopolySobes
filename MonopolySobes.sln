@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MonopolySobes", "MonopolySobes\MonopolySobes.csproj", "{149DCB59-114C-4784-A771-BF1E662C2152}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MonopolySobes.Test", "MonopolySobes.Test\MonopolySobes.Test.csproj", "{682287AD-71E5-465D-9D25-C49ECAFE1E52}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{149DCB59-114C-4784-A771-BF1E662C2152}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{149DCB59-114C-4784-A771-BF1E662C2152}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{149DCB59-114C-4784-A771-BF1E662C2152}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{149DCB59-114C-4784-A771-BF1E662C2152}.Release|Any CPU.Build.0 = Release|Any CPU
+		{682287AD-71E5-465D-9D25-C49ECAFE1E52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{682287AD-71E5-465D-9D25-C49ECAFE1E52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{682287AD-71E5-465D-9D25-C49ECAFE1E52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{682287AD-71E5-465D-9D25-C49ECAFE1E52}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
