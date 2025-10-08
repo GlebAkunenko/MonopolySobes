@@ -1,6 +1,8 @@
 ﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003ATransaction_002Ecs_002Fl_003AC_0021_003FUsers_003Fakune_003FAppData_003FRoaming_003FJetBrains_003FRider2024_002E3_003Fresharper_002Dhost_003FDecompilerCache_003Fdecompiler_003F7c146ec4bd01406aabed6a779b37b9c3a1910_003F1e_003Fed1903a1_003FTransaction_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=9cae7d6a_002Ddc8f_002D45d5_002Db3d7_002D0802af761fe6/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="AddTransaction_1transaction_CorrectAmount" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;TestAncestor&gt;&#xD;
     &lt;TestId&gt;xUnit::682287AD-71E5-465D-9D25-C49ECAFE1E52::net8.0::MonopolySobes.Test.DomainTests.WalletTests&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::682287AD-71E5-465D-9D25-C49ECAFE1E52::net8.0::MonopolySobes.Test.QueryTests.GetMonthAmoutTests&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>

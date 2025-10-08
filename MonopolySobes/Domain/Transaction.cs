@@ -8,6 +8,12 @@ public class Transaction
     public string Description { get; protected set; }
     public TransactionType Type { get; protected set; }
 
+    public int Effect => Type switch
+    {
+        TransactionType.Income => Amount,
+        TransactionType.Expense => -Amount,
+    };
+
     protected Transaction()
     {
     }
