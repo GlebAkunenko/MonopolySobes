@@ -4,9 +4,9 @@ namespace MonopolySobes.App.DTOs;
 
 public class TransactionReportDto
 {
-    public DateTime DateTime { get; set; }
-    public TransactionType TransactionType { get; set; }
-    public int Amount { get; set; }
+    public DateTime DateTime { get; }
+    public TransactionType TransactionType { get; }
+    public int Amount { get; }
 
     public TransactionReportDto(Transaction model)
     {
